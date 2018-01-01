@@ -1,1 +1,1 @@
-- [Transmision Actions](https://github.com/silvelo/telegram-actions/wiki/Transmission-Actions)
+- [Transmission Actions](https://github.com/silvelo/telegram-actions/wiki/Transmission-Actions)
