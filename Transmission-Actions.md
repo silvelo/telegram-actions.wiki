@@ -14,7 +14,7 @@ After that you can add transmission actions to program, the default actions are:
 
 Add File Configure
 ------
-To use add file torrents you must enabled and edit incomplete-dir and watch-dir properties on settings.json. The incomplete-dir  and watch-dir will be same path. The torrent file will download is that path and transmission load automatically.
+To use add file torrents you must enabled and edit **incomplete-dir** and **watch-dir** properties on settings.json. The **incomplete-dir**  and **watch-dir** will be same path. The torrent file will download is that path and transmission load automatically.
 
 Transmission settings
 ------------
