@@ -1,1 +1,1 @@
-Welcome to the telegram-actions wiki!
+- [Transmision Actions](https://github.com/silvelo/telegram-actions/wiki/Transmission-Actions)
